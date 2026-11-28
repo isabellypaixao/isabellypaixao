@@ -85,10 +85,11 @@ Desenvolvimento de um site institucional para o Núcleo de Estudos Afro-Brasilei
 
 </div>
 
-## 📈 Atividade
+
+## 📈 Atividade no GitHub
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=isabellypaixao&bg_color=0d1117&color=b084f5&line=7945b5&point=d8c4ff&area=true&hide_border=true"/>
+  <img width="100%" 
+    src="https://github-readme-activity-graph.vercel.app/graph?username=isabellypaixao&theme=react-dark&color=b084f5&line=9561d4&point=d8c4ff&hide_border=true"
+    alt="Gráfico de contribuições no GitHub"/>
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:351654,50:7945B5,100:B084F5&height=120&section=footer"/>
