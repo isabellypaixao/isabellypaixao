@@ -64,11 +64,14 @@ Desenvolvimento front-end do site oficial da XI Exposição Tecnológica do IFRN
 
 [🔗 Acessar site oficial](https://www.expotec2026cn.cloud/)
 
-### Site institucional do NEABI
 
-Desenvolvimento de uma plataforma web destinada à divulgação de ações, projetos, eventos e conteúdos institucionais.
+### Site institucional do NEABI — IFRN
+
+Desenvolvimento de um site institucional para o Núcleo de Estudos Afro-Brasileiros e Indígenas (NEABI) do IFRN – Campus Currais Novos, voltado à divulgação de ações, projetos, eventos e materiais educativos.
 
 `HTML` `CSS` `JavaScript`
+
+[🔗 Acessar site](https://isabellypaixao.github.io/neabi-currais-novos/index.html)
 
 ## 📊 Estatísticas do GitHub
 
